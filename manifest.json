@@ -1,0 +1,11 @@
+{
+  "name": "Lagos Runner",
+  "short_name": "Lagos Runner",
+  "description": "An exciting endless running game set in Lagos, Nigeria.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b12",
+  "theme_color": "#090b12"
+}
